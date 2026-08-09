@@ -121,7 +121,8 @@ export function Contact() {
 
     const emailRecipient = identity.links.email;
     const triggerMailtoFallback = () => {
-      const mailtoUrl = `mailto:${emailRecipient}?subject=${encodeURIComponent(`Contact from ${form.name}`)}&body=${encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\nMessage:\n${form.message}`)}`;
+      const bodyText = `${form.message}\r\n\r\n---\r\nFrom: ${form.name}\r\nEmail: ${form.email}`;
+      const mailtoUrl = `mailto:${emailRecipient}?subject=${encodeURIComponent(`Portfolio Contact: ${form.name}`)}&body=${encodeURIComponent(bodyText)}`;
       window.location.href = mailtoUrl;
       setStatus('success');
       setForm({ name: '', email: '', message: '' })
