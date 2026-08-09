@@ -8,8 +8,10 @@
     "dev": "vite --base=/portfolio/",
     "prebuild": "node scripts/generate-seo-assets.mjs",
     "build": "tsc && vite build --base=/portfolio/ && node scripts/run-react-snap.mjs",
+    "typecheck": "tsc --noEmit",
     "preview": "vite preview",
-    "deploy": "npm run build && gh-pages -d dist"
+    "deploy": "npm run build && gh-pages -d dist",
+    "prepare": "husky"
   },
   "dependencies": {
     "@fontsource/geist-sans": "^5.3.0",
@@ -30,6 +32,7 @@
     "@vitejs/plugin-react": "^4.3.1",
     "autoprefixer": "^10.4.19",
     "gh-pages": "^6.1.1",
+    "husky": "^9.1.7",
     "postcss": "^8.4.39",
     "puppeteer": "^25.3.0",
     "react-snap": "^1.23.0",

@@ -10,17 +10,14 @@
  * ─────────────────────────────────────────────────────────────────
  */
 
-import { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+
 import { SectionWrapper }  from '../layout/SectionWrapper'
 import { FadeIn }          from '../animations/FadeIn'
 import { StaggerChildren } from '../animations/StaggerChildren'
 import { ProjectCard }     from '../ui/ProjectCard'
 import { projects }        from '../../data/portfolio.data'
 import { SECTION_IDS }     from '../../lib/constants'
-import { fadeUp }          from '../../lib/motion'
 import { cn }              from '../../lib/utils'
-import type { Project }    from '../../data/portfolio.data'
 
 export function Projects() {
   const personalProjects = projects.filter((p) => p.id === 'imagnify' || p.id === 'mcp-integration-gateway')

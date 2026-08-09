@@ -12,7 +12,6 @@ import { identity } from '../../data/portfolio.data'
 import { staggerContainer, fadeUp } from '../../lib/motion'
 import { scrollToSection, normalizeSectionId } from '../../lib/navigation'
 
-import { ThemeToggle } from '../ui/ThemeToggle'
 
 const resumeHref = `${import.meta.env.BASE_URL}Sakib_Devlekar_Backend_Engineer.pdf`
 
