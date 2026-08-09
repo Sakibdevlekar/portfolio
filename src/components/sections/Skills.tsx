@@ -18,19 +18,11 @@ import { fadeUp } from '../../lib/motion'
 import { cn }              from '../../lib/utils'
 import type { SkillLevel } from '../../data/portfolio.data'
 
-import { 
-  SiNodedotjs, SiExpress, SiMongodb, SiMysql, SiRedis, SiPostgresql,
-  SiClickhouse, SiJavascript, SiTypescript, SiJest, SiDocker,
-  SiSocketdotio, SiLinux, SiNginx, SiDigitalocean, SiVercel, SiGithubactions,
-  SiNestjs, SiHtml5, SiCss, SiReact, SiTailwindcss, SiCloudinary, SiStripe, SiRazorpay,
-  SiGit, SiPostman, SiSwagger
-} from 'react-icons/si'
-import { FaAws } from 'react-icons/fa'
 import { Code2 } from 'lucide-react'
 
 // Icon Mapping with official colors
 const getIconConfig = (name: string) => {
-  const iconMap: Record<string, { Icon?: React.ElementType, color?: string, fallbackClass?: string, iconUrl?: string, invertInLightMode?: boolean }> = {
+  const iconMap: Record<string, { Icon?: React.ElementType, color?: string, fallbackClass?: string, iconUrl?: string, invertInLightMode?: boolean, customClass?: string }> = {
     'Node.js': { iconUrl: 'https://skillicons.dev/icons?i=nodejs' },
     'Express.js': { iconUrl: 'https://skillicons.dev/icons?i=express' },
     'NestJS': { iconUrl: 'https://skillicons.dev/icons?i=nestjs' },
