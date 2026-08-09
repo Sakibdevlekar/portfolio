@@ -26,7 +26,7 @@ export const identity = {
   links: {
     github:   'https://github.com/Sakibdevlekar',
     linkedin: 'https://www.linkedin.com/in/sakib-devlekar/',
-    portfolio: 'TODO: add URL',
+    portfolio: 'https://sakibdevlekar.github.io/portfolio/',
     email:    'sakibdevlekar96@gmail.com',
   },
 } as const
@@ -307,7 +307,7 @@ export const certifications: Array<{
 
 export const seo = {
   siteName:    'Sakib Devlekar',
-  siteUrl:     'TODO: add site url',
+  siteUrl:     'https://sakibdevlekar.github.io/portfolio/',
   title:       'Sakib Devlekar | Backend Engineer',
   description: 'Backend Engineer with 3+ years designing and building scalable, reliable backend systems using Node.js, Express.js, and SQL/NoSQL databases.',
   keywords:    [
