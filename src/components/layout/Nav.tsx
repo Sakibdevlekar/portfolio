@@ -164,7 +164,7 @@ export function Nav({ currentSection }: NavProps) {
               <Linkedin className="w-4 h-4" aria-hidden="true" />
             </a>
 
-            <ThemeToggle />
+            {/* <ThemeToggle /> */}
 
             <a
               href={resumeHref}
@@ -264,7 +264,7 @@ export function Nav({ currentSection }: NavProps) {
               </motion.ul>
 
               <div className="flex items-center justify-between pt-4 border-t border-base-200 dark:border-white/10">
-                <ThemeToggle />
+                {/* <ThemeToggle /> */}
                 <a
                   href={resumeHref}
                   download

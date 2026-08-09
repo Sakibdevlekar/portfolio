@@ -15,7 +15,7 @@ import { About } from './components/sections/About'
 import { Skills } from './components/sections/Skills'
 import { Experience } from './components/sections/Experience'
 import { Projects } from './components/sections/Projects'
-import { CaseStudies } from './components/sections/CaseStudies'
+import { BluebashWork } from './components/sections/BluebashWork'
 import { OpenSource } from './components/sections/OpenSource'
 import { Testimonials } from './components/sections/Testimonials'
 import { Contact } from './components/sections/Contact'
@@ -29,8 +29,8 @@ export default function App() {
     SECTION_IDS.about,
     SECTION_IDS.skills,
     SECTION_IDS.experience,
+    SECTION_IDS.bluebashWork,
     SECTION_IDS.projects,
-    SECTION_IDS.caseStudies,
     'open-source',
     'testimonials',
     SECTION_IDS.contact,
@@ -79,8 +79,8 @@ export default function App() {
         <About />
         <Skills />
         <Experience />
+        <BluebashWork />
         <Projects />
-        <CaseStudies />
         <OpenSource />
         <Testimonials />
         <Contact />

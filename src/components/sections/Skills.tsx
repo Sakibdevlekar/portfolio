@@ -31,38 +31,41 @@ import { Code2 } from 'lucide-react'
 // Icon Mapping with official colors
 const getIconConfig = (name: string) => {
   const iconMap: Record<string, { Icon?: React.ElementType, color?: string, fallbackClass?: string, iconUrl?: string, invertInLightMode?: boolean }> = {
-    'Node.js': { Icon: SiNodedotjs, color: '#5FA04E' },
-    'Express.js': { Icon: SiExpress, fallbackClass: 'text-[var(--color-text-heading)]' },
-    'NestJS': { Icon: SiNestjs, color: '#E0234E' },
-    'Socket.io': { Icon: SiSocketdotio, fallbackClass: 'text-[var(--color-text-heading)]' },
+    'Node.js': { iconUrl: 'https://skillicons.dev/icons?i=nodejs' },
+    'Express.js': { iconUrl: 'https://skillicons.dev/icons?i=express' },
+    'NestJS': { iconUrl: 'https://skillicons.dev/icons?i=nestjs' },
+    'Socket.io': { iconUrl: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg', customClass: 'dark:invert' },
     'BullMQ': { iconUrl: 'https://bullmq.io/images/favicon.ico' },
-    'MongoDB': { Icon: SiMongodb, color: '#47A248' },
-    'PostgreSQL': { Icon: SiPostgresql, color: '#4169E1' },
-    'MySQL': { Icon: SiMysql, color: '#4479A1' },
-    'ClickHouse': { Icon: SiClickhouse, color: '#FFCC01' },
-    'Redis': { Icon: SiRedis, color: '#DC382D' },
-    'JavaScript': { Icon: SiJavascript, color: '#F7DF1E' },
-    'TypeScript': { Icon: SiTypescript, color: '#3178C6' },
-    'HTML5': { Icon: SiHtml5, color: '#E34F26' },
-    'CSS3': { Icon: SiCss, color: '#1572B6' },
-    'React': { Icon: SiReact, color: '#61DAFB' },
-    'TailwindCSS': { Icon: SiTailwindcss, color: '#06B6D4' },
-    'AWS': { Icon: FaAws, color: '#FF9900' },
-    'DigitalOcean': { Icon: SiDigitalocean, color: '#0080FF' },
-    'Vercel': { Icon: SiVercel, fallbackClass: 'text-[var(--color-text-heading)]' },
-    'Nginx': { Icon: SiNginx, color: '#009639' },
-    'Linux': { Icon: SiLinux, color: '#FCC624' },
-    'Cloudinary': { Icon: SiCloudinary, color: '#3448C5' },
-    'Stripe': { Icon: SiStripe, color: '#635BFF' },
-    'Razorpay': { Icon: SiRazorpay, color: '#02042B' },
-    'Docker': { Icon: SiDocker, color: '#2496ED' },
-    'GitHub Actions': { Icon: SiGithubactions, color: '#2088FF' },
-    'Git': { Icon: SiGit, color: '#F05032' },
-    'Postman': { Icon: SiPostman, color: '#FF6C37' },
-    'Jest': { Icon: SiJest, color: '#C21325' },
-    'Swagger': { Icon: SiSwagger, color: '#85EA2D' },
+    'MongoDB': { iconUrl: 'https://skillicons.dev/icons?i=mongodb' },
+    'PostgreSQL': { iconUrl: 'https://skillicons.dev/icons?i=postgres' },
+    'MySQL': { iconUrl: 'https://skillicons.dev/icons?i=mysql' },
+    'ClickHouse': { iconUrl: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/clickhouse/clickhouse-original.svg' },
+    'Redis': { iconUrl: 'https://skillicons.dev/icons?i=redis' },
+    'JavaScript': { iconUrl: 'https://skillicons.dev/icons?i=js' },
+    'JavaScript (ES2022+)': { iconUrl: 'https://skillicons.dev/icons?i=js' },
+    'TypeScript': { iconUrl: 'https://skillicons.dev/icons?i=ts' },
+    'HTML5': { iconUrl: 'https://skillicons.dev/icons?i=html' },
+    'CSS3': { iconUrl: 'https://skillicons.dev/icons?i=css' },
+    'React': { iconUrl: 'https://skillicons.dev/icons?i=react' },
+    'TailwindCSS': { iconUrl: 'https://skillicons.dev/icons?i=tailwind' },
+    'AWS (EC2, S3)': { iconUrl: 'https://skillicons.dev/icons?i=aws' },
+    'AWS': { iconUrl: 'https://skillicons.dev/icons?i=aws' },
+    'DigitalOcean': { iconUrl: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/digitalocean/digitalocean-original.svg' },
+    'Vercel': { iconUrl: 'https://skillicons.dev/icons?i=vercel' },
+    'Nginx': { iconUrl: 'https://skillicons.dev/icons?i=nginx' },
+    'PM2': { iconUrl: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/pm2/pm2-original.svg' },
+    'Linux': { iconUrl: 'https://skillicons.dev/icons?i=linux' },
+    'Cloudinary': { iconUrl: 'https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/cloudinary.svg', customClass: 'dark:invert text-blue-600' },
+    'Stripe': { iconUrl: 'https://assets.stripeassets.com/fzn2n1nzq965/nu0iR4KqmkdJ52fgRts09/c3a10df318e7ffb1f516073daadea625/favicon.ico' },
+    'Razorpay': { iconUrl: 'https://razorpay.com/favicon.ico' },
+    'Docker': { iconUrl: 'https://skillicons.dev/icons?i=docker' },
+    'GitHub Actions': { iconUrl: 'https://skillicons.dev/icons?i=githubactions' },
+    'Git': { iconUrl: 'https://skillicons.dev/icons?i=git' },
+    'Postman': { iconUrl: 'https://skillicons.dev/icons?i=postman' },
+    'Jest': { iconUrl: 'https://skillicons.dev/icons?i=jest' },
+    'Swagger': { iconUrl: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg' },
     'Claude': { iconUrl: 'https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/claudecode-color.png' },
-    'Cursor': { iconUrl: 'https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/cursor.png', invertInLightMode: true },
+    'Cursor': { iconUrl: 'https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/cursor.png', customClass: 'invert dark:invert-0' },
     'Google Antigravity': { iconUrl: 'https://antigravity.google/favicon.ico' },
     'Lovable': { iconUrl: 'https://lovable.dev/favicon.ico' },
   }
@@ -124,8 +127,8 @@ function SkillChip({
             src={config.iconUrl} 
             alt={name} 
             className={cn(
-              "w-5 h-5 transition-transform duration-300 group-hover:scale-110 object-contain rounded-sm",
-              config.invertInLightMode && "dark:invert-0 invert"
+              "w-6 h-6 transition-transform duration-300 group-hover:scale-110 object-contain rounded-[4px]",
+              config.customClass
             )} 
           />
         ) : Icon ? (
@@ -191,7 +194,7 @@ export function Skills() {
           Engineering Arsenal
         </h2>
         <p className="mt-4 text-[var(--color-text-body)] text-lg max-w-[48ch]">
-          Filtered strictly by what I've deployed and maintained in production. No fluff, just the core backend stack.
+          Tools, technologies, and platforms I use to build, scale, and maintain modern applications.
         </p>
       </FadeIn>
 

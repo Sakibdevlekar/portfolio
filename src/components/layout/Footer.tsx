@@ -12,21 +12,22 @@ export function Footer() {
 
   return (
     <footer
-      className="relative border-t border-blue-100 dark:border-base-800 bg-[#dbeafe] dark:bg-base-950 overflow-hidden"
+      className="relative border-t border-blue-100 dark:border-base-800 bg-white dark:bg-base-950 overflow-hidden"
       role="contentinfo"
       aria-label="Site footer"
     >
-      {/* Uniform digital pixel noise pattern matching the reference image */}
+      {/* Base gradient fading from white to baby blue at the bottom */}
+      <div className="absolute inset-0 z-0 bg-gradient-to-b from-transparent to-[#bce0fd] dark:to-blue-900/40 pointer-events-none" />
+      
+      {/* Perfectly Uniform Dot Grid (Zero Noise) */}
       <div 
         className="absolute inset-0 z-0 opacity-100 pointer-events-none"
         style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='24' height='24' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='0' y='0' width='4' height='4' fill='rgba(255,255,255,0.6)'/%3E%3Crect x='8' y='8' width='4' height='4' fill='rgba(255,255,255,0.3)'/%3E%3Crect x='16' y='4' width='4' height='4' fill='rgba(255,255,255,0.5)'/%3E%3Crect x='4' y='16' width='4' height='4' fill='rgba(255,255,255,0.2)'/%3E%3Crect x='12' y='20' width='4' height='4' fill='rgba(255,255,255,0.4)'/%3E%3Crect x='20' y='12' width='4' height='4' fill='rgba(255,255,255,0.7)'/%3E%3C/svg%3E")`,
-          backgroundSize: '24px 24px'
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='16' height='16' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='0' y='0' width='2' height='2' fill='rgba(255,255,255,0.6)'/%3E%3C/svg%3E")`,
+          backgroundSize: '16px 16px',
+          maskImage: 'linear-gradient(to bottom, transparent 0%, transparent 35%, black 100%)',
+          WebkitMaskImage: 'linear-gradient(to bottom, transparent 0%, transparent 35%, black 100%)'
         }}
-      />
-      {/* Soft overlay to ensure text readability */}
-      <div 
-        className="absolute inset-0 z-0 bg-white/40 dark:bg-base-950/80 pointer-events-none"
       />
 
       <div className="relative z-10 container-wide py-12">
@@ -99,11 +100,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-6 border-t border-base-200">
-          <p className="text-xs text-base-400">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-6 border-t border-blue-200/50 dark:border-base-800">
+          <p className="text-xs text-blue-950/70 dark:text-base-400 font-medium tracking-wide relative z-20">
             © {year} {identity.name}. All rights reserved.
           </p>
-          <p className="text-xs text-base-400">
+          <p className="text-xs text-blue-950/70 dark:text-base-400 font-medium tracking-wide relative z-20">
             Built with React · TypeScript · Tailwind · Framer Motion
           </p>
         </div>
