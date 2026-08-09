@@ -9,7 +9,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { SectionWrapper } from '../layout/SectionWrapper'
 import { FadeIn }         from '../animations/FadeIn'
 import { cn }             from '../../lib/utils'
-import { ExternalLink, Star }  from 'lucide-react'
+import { Star }  from 'lucide-react'
 
 // ── Add real testimonials here when available ──────────────────────
 // Each entry: { name, role, company, avatar?, quote }
