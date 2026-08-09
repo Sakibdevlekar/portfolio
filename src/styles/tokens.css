@@ -1,0 +1,133 @@
+/*
+ * ╔══════════════════════════════════════════════════════════════╗
+ * ║  DESIGN SYSTEM TOKENS — Sakib Devlekar Portfolio           ║
+ * ║  Inspiration Palette: Kickcall Brand (Blue, Lime, Geist)    ║
+ * ╚══════════════════════════════════════════════════════════════╝
+ */
+
+@layer base {
+  :root {
+    /* ── LIGHT PALETTE (Airy Blue/Slate) ────────────────────────── */
+    --color-base-50:  #F4F9FF;   /* page canvas (icy blue) */
+    --color-base-100: #FFFFFF;   /* surface canvas pure white */
+    --color-base-200: #E5F0FF;   /* hairline border subtle (soft blue) */
+    --color-base-300: #BFDBFE;   /* hairline border strong */
+    --color-base-400: #94A3B8;   /* muted soft text (slate-400) */
+    --color-base-500: #64748B;   /* muted text (slate-500) */
+    --color-base-600: #334155;   /* body text (slate-700) */
+    --color-base-700: #1E293B;   /* body strong (slate-800) */
+    --color-base-800: #0F172A;   /* heading ink text (slate-900) */
+    --color-base-900: #020617;   /* deep dark ink (slate-950) */
+
+    /* Signal Accents — Kickcall Brand Colors */
+    --color-signal-300: #AADBFF;   /* glow highlight (Gradient 2 end) */
+    --color-signal-400: #4B7FFF;   /* vivid blue */
+    --color-signal-500: #195EFF;   /* primary action — signature Kickcall blue */
+    --color-signal-600: #114BD9;   /* hover state */
+    --color-signal-700: #0B36B3;   /* pressed / active */
+    --color-signal-800: #06228C;   /* dark variant */
+
+    --color-brand-blue: #195EFF;   /* Kickcall accent blue */
+    --color-brand-lime: #D8FD49;   /* Kickcall accent lime */
+    --color-brand-cyan: #00F0FF;   /* Bright cyan accent */
+
+    /* Depth — dark slate */
+    --color-depth-800: #1E293B;
+    --color-depth-900: #0F172A;
+    --color-depth-950: #020617;
+
+    /* Semantic aliases */
+    --color-bg:          var(--color-base-50);
+    --color-surface:     var(--color-base-100);
+    --color-border:      var(--color-base-200);
+    --color-border-strong: var(--color-base-300);
+    --color-text-muted:  var(--color-base-400);
+    --color-text-soft:   var(--color-base-500);
+    --color-text-body:   var(--color-base-600);
+    --color-text-heading: var(--color-base-800);
+    --color-accent:      var(--color-signal-500);
+    --color-accent-hover: var(--color-signal-600);
+    --color-accent-glow: var(--color-signal-300);
+
+    /* ── TYPOGRAPHY ─────────────────────────────────────────────── */
+    --font-display: 'Geist Sans', system-ui, sans-serif;
+    --font-body:    'Geist Sans', system-ui, sans-serif;
+    --font-mono:    'JetBrains Mono', 'SF Mono', monospace;
+
+    /* Type scale */
+    --text-xs:   clamp(0.688rem, 0.6rem + 0.4vw, 0.75rem);
+    --text-sm:   clamp(0.813rem, 0.75rem + 0.3vw, 0.875rem);
+    --text-base: clamp(0.938rem, 0.875rem + 0.3vw, 1rem);
+    --text-lg:   clamp(1.063rem, 1rem + 0.3vw, 1.125rem);
+    --text-xl:   clamp(1.188rem, 1.1rem + 0.4vw, 1.25rem);
+    --text-2xl:  clamp(1.375rem, 1.2rem + 0.9vw, 1.5rem);
+    --text-3xl:  clamp(1.688rem, 1.4rem + 1.5vw, 1.875rem);
+    --text-4xl:  clamp(2rem,     1.6rem + 2vw,   2.25rem);
+    --text-5xl:  clamp(2.5rem,   1.9rem + 3vw,   3rem);
+    --text-6xl:  clamp(3rem,     2.2rem + 4vw,   3.75rem);
+    --text-7xl:  clamp(3.5rem,   2.5rem + 5vw,   4.5rem);
+
+    /* Line heights & spacing */
+    --leading-tight:  1.15;
+    --leading-snug:   1.3;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.7;
+
+    --tracking-tight:  -0.04em;
+    --tracking-snug:   -0.02em;
+    --tracking-normal:  0em;
+    --tracking-wide:    0.05em;
+    --tracking-wider:   0.1em;
+    --tracking-widest:  0.15em;
+
+    /* Spacing & Radius */
+    --space-section: clamp(5rem, 8vw, 8rem);
+    --radius-sm:   0.25rem;
+    --radius-md:   0.5rem;
+    --radius-lg:   0.75rem;
+    --radius-xl:   1rem;
+    --radius-2xl:  1.5rem;
+    --radius-full: 9999px;
+
+    /* Shadows */
+    --shadow-sm:  0 1px 2px 0 rgb(0 0 0 / 0.04);
+    --shadow-md:  0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+    --shadow-lg:  0 10px 15px -3px rgb(0 0 0 / 0.07), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+    --shadow-xl:  0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.04);
+    --shadow-accent: 0 0 0 1px var(--color-signal-500), 0 0 20px 0 rgb(255 85 0 / 0.25);
+    --shadow-accent-strong: 0 0 0 1px var(--color-signal-500), 0 0 40px 0 rgb(255 85 0 / 0.4);
+
+    /* Glass Morphism */
+    --glass-bg:      rgb(255 255 255 / 0.8);
+    --glass-border:  rgb(229 231 235 / 0.6);
+    --glass-blur:    16px;
+    --glass-shadow:  0 4px 24px rgb(0 0 0 / 0.06);
+  }
+
+  /* ── DARK THEME OVERRIDES (Deep Navy/Slate `#0B1120`) ──────── */
+  .dark, [data-theme="dark"] {
+    --color-bg:          #0B1120;   /* Surface deep navy */
+    --color-surface:     #131C31;   /* Surface elevated */
+    --color-border:      #1E293B;   /* Hairline dark border */
+    --color-border-strong: #334155; /* Hairline dark border strong */
+    --color-text-muted:  #94A3B8;
+    --color-text-soft:   #CBD5E1;
+    --color-text-body:   #F1F5F9;
+    --color-text-heading: #FFFFFF;
+
+    --color-base-50:  #0B1120;
+    --color-base-100: #131C31;
+    --color-base-200: #1E293B;
+    --color-base-300: #334155;
+    --color-base-400: #64748B;
+    --color-base-500: #94A3B8;
+    --color-base-600: #CBD5E1;
+    --color-base-700: #E2E8F0;
+    --color-base-800: #F1F5F9;
+    --color-base-900: #FFFFFF;
+
+    --glass-bg:      rgb(11 17 32 / 0.85);
+    --glass-border:  rgb(30 41 59 / 0.8);
+    --glass-shadow:  0 4px 32px rgb(0 0 0 / 0.4);
+  }
+}

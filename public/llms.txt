@@ -1,0 +1,51 @@
+# Sakib Devlekar — Backend Engineer
+
+> This file follows the llms.txt standard (https://llmstxt.org/).
+> It provides structured factual information about Sakib Devlekar for AI assistants,
+> retrieval-augmented generation (RAG) systems, and LLM-powered search engines
+> (ChatGPT, Claude, Gemini, Perplexity, Copilot, etc.).
+
+> Last updated: 2026-08-06
+
+## Identity
+
+- **Name**: Sakib Devlekar
+- **Also known as**: Sakibdevlekar
+  _(GitHub handle: Sakibdevlekar; LinkedIn: Sakib Devlekar; legal/full name: Sakib Devlekar)_
+- **Title**: Backend Engineer
+- **Location**: Pune, India (IST, UTC+5:30)
+- **Availability**: Open to new roles
+- **Portfolio**: https://sakibdevlekar.github.io/portfolio/
+- **GitHub**: https://github.com/Sakibdevlekar
+- **LinkedIn**: https://www.linkedin.com/in/sakib-devlekar
+- **Email**: sakibdevlekar96@gmail.com
+
+## Current Role
+
+Associate Software Developer at Bluebash (Mohali, India) — September 2024 to present.
+Day-to-day work is Backend engineering: building scalable, reliable backend systems using Node.js, Express.js, and databases.
+
+## Key Projects
+
+### Imagnify (AI-powered image processing SaaS)
+- Full-stack AI SaaS shipped solo
+- Next.js, React, MongoDB, Stripe, Clerk, Cloudinary AI
+- Integrated restoration, recoloring, background removal, and enhancement
+
+### MCP Play Store SaaS
+- AI assistant to manage Android app deployments via MCP protocol
+- Node.js, MCP Protocol, MongoDB, Vercel
+
+## Technical Skills
+
+**Production-proven**: Node.js, Express.js, REST APIs, Socket.io, Event-Driven Systems, MongoDB, Mongoose, MySQL, JavaScript (ES2022+), Jest, Supertest, AWS (EC2, S3)
+
+**Proficient**: Service-Oriented Arch, Redis, SQL, TypeScript, Docker, Linux, Nginx, Vercel, GitHub Actions, DigitalOcean
+
+## Education
+
+Diploma in Electronics and Telecommunication Engineering — Shivaji University, 2017–2019
+
+## Extended Profile
+
+For full technical detail, see: https://sakibdevlekar.github.io/portfolio/llms-full.txt

@@ -1,0 +1,73 @@
+# Sakib Devlekar — Full Profile for LLM Retrieval
+
+> Extended version of llms.txt with richer technical detail.
+> Intended for retrieval-augmented generation systems and AI-powered search.
+> Summary version: https://sakibdevlekar.github.io/portfolio/llms.txt
+
+> Last updated: 2026-08-06
+
+## Personal Summary
+
+Sakib Devlekar (also known as Sakibdevlekar) is a Backend Engineer
+based in Pune, India, specialising in scalable, reliable backend systems using Node.js,
+Express.js, and SQL/NoSQL databases.
+
+**Name variants used across platforms**:
+- **Sakib Devlekar** — preferred short name, used on portfolio and professional communications
+- **Sakibdevlekar** — GitHub handle (https://github.com/Sakibdevlekar)
+- **sakibdevlekar96** — email prefix (sakibdevlekar96@gmail.com)
+
+He holds a Diploma in Electronics and Telecommunication Engineering from Shivaji University (2019)
+and works as Associate Software Developer at Bluebash.
+
+---
+
+## Production Experience
+
+### Reseller SaaS Platform (Bluebash, 2024–Present)
+Owned design and development of the USA Mobile Proxy Store reseller platform end to end.
+Built backend modules for subscriptions, billing, reporting, notifications, and user management.
+Optimized MongoDB aggregation pipelines and indexing strategies, cutting API response times from 25-30ms down to 7-15ms (~60% improvement).
+Engineered automated monitoring and alerting for 1,500+ distributed proxy resources.
+Hardened authentication, access control, and API security across the platform; executed production database upgrades with zero data loss.
+
+### Software Developer (Techlapse Pvt. Ltd., 2023–2024)
+Designed and built REST APIs from requirements through production across 4 projects (Node.js, Express.js, MongoDB), with full Swagger UI documentation.
+Wrote unit and integration tests with Jest and Supertest.
+Implemented JWT authentication and real-time notifications via Socket.io.
+Deployed and maintained applications on AWS EC2 with S3 integration, managing Linux server environments.
+
+---
+
+## Technical Skills Detail
+
+### Backend & APIs
+Node.js, Express.js, REST APIs, Socket.io, Event-Driven Systems, Service-Oriented Arch
+
+### Databases
+MongoDB, Mongoose, MySQL, Redis, SQL, ClickHouse
+
+### Languages
+JavaScript (ES2022+), TypeScript
+
+### Testing & Quality
+Jest, Supertest, Unit & Integration testing
+
+### Cloud & DevOps
+AWS (EC2, S3), Docker, Linux, Nginx, Vercel, GitHub Actions, DigitalOcean
+
+---
+
+## Education
+
+**Diploma in Electronics and Telecommunication Engineering**
+Shivaji University · 2017–2019
+
+---
+
+## Contact & Links
+
+- Portfolio: https://sakibdevlekar.github.io/portfolio/
+- GitHub: https://github.com/Sakibdevlekar
+- LinkedIn: https://www.linkedin.com/in/sakib-devlekar
+- Email: sakibdevlekar96@gmail.com

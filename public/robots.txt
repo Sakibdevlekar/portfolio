@@ -1,0 +1,23 @@
+# robots.txt - Sakib Devlekar Portfolio
+# https://sakibdevlekar.github.io/portfolio/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sakibdevlekar.github.io/portfolio/sitemap.xml
+
+User-agent: GPTBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Claude-Web
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: PerplexityBot
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Google-Extended
+Allow: /llms.txt
+Allow: /llms-full.txt
