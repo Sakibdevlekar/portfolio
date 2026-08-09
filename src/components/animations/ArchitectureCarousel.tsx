@@ -135,7 +135,7 @@ export function ArchitectureCarousel() {
         <div className="absolute inset-0 bg-grid opacity-[0.05] dark:opacity-10 pointer-events-none" />
 
         {/* Dynamic Background Pulse */}
-        <motion.div 
+        <motion.div
           className="absolute inset-0 bg-gradient-to-br from-[var(--color-signal-500)]/10 to-transparent pointer-events-none"
           animate={{ opacity: [0.5, 0.8, 0.5] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
@@ -188,9 +188,9 @@ export function ArchitectureCarousel() {
                   strokeWidth="2"
                   fill="none"
                   initial={{ pathLength: 0, opacity: 0 }}
-                  animate={{ 
-                    pathLength: activeStep >= conn.activeAt ? 1 : 0, 
-                    opacity: activeStep >= conn.activeAt ? 1 : 0 
+                  animate={{
+                    pathLength: activeStep >= conn.activeAt ? 1 : 0,
+                    opacity: activeStep >= conn.activeAt ? 1 : 0
                   }}
                   transition={{ duration: 0.8, ease: "easeOut" }}
                   filter="url(#glowCarousel)"
@@ -225,9 +225,9 @@ export function ArchitectureCarousel() {
               const isActive = activeStep >= i
               const color = nodeColors[i % 4]
               return (
-                <motion.div 
-                  key={node.id} 
-                  className="absolute flex flex-col items-center gap-2" 
+                <motion.div
+                  key={node.id}
+                  className="absolute flex flex-col items-center gap-2"
                   style={{ top: node.y, left: node.x }}
                 >
                   <div className={`w-14 h-14 rounded-2xl border flex items-center justify-center transition-all duration-500 relative ${isActive ? `bg-[var(--color-surface)] ${color.border} ${color.shadow} -translate-y-1 z-10` : 'bg-[var(--color-bg)] border-[var(--color-border)]'}`}>
@@ -241,7 +241,7 @@ export function ArchitectureCarousel() {
         </AnimatePresence>
 
         {/* Floating Status HUD (Full Capability) */}
-        <motion.div 
+        <motion.div
           className="absolute bottom-6 left-6 px-4 py-2 rounded-xl bg-[var(--color-surface)]/90 backdrop-blur-md border border-[var(--color-border-strong)] flex flex-col gap-1 z-10"
         >
           <div className="flex items-center gap-2">
@@ -269,7 +269,7 @@ export function ArchitectureCarousel() {
               Architecture {activeIndex + 1}/{architectures.length}
             </span>
             <AnimatePresence mode="wait">
-              <motion.h4
+              <motion.h3
                 key={currentArch.id}
                 initial={{ opacity: 0, y: 5 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -277,7 +277,7 @@ export function ArchitectureCarousel() {
                 className="font-display text-lg font-bold text-[var(--color-text-heading)]"
               >
                 {currentArch.name}
-              </motion.h4>
+              </motion.h3>
             </AnimatePresence>
             <span className="text-xs text-[var(--color-text-muted)] mt-1">{currentArch.desc}</span>
           </div>
@@ -287,6 +287,7 @@ export function ArchitectureCarousel() {
             {architectures.map((_, i) => (
               <button
                 key={i}
+                aria-label={`View slide ${i + 1}`}
                 onClick={() => { setActiveIndex(i); setActiveStep(0); }}
                 className={`w-2 h-2 rounded-full transition-all duration-300 ${activeIndex === i ? 'w-6 bg-[var(--color-brand-lime)]' : 'bg-[var(--color-border-strong)] hover:bg-[var(--color-signal-500)]'}`}
               />
