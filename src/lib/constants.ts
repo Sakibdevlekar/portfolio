@@ -4,7 +4,7 @@ export const SECTION_IDS = {
   skills:      'skills',
   experience:  'experience',
   projects:    'projects',
-  caseStudies: 'case-studies',
+  bluebashWork: 'bluebash-work',
   contact:     'contact',
 } as const
 
@@ -28,7 +28,6 @@ export const HERO_ROLES = [
 /** Stat cards shown in About section */
 export const ABOUT_STATS = [
   { value: '3+',    label: 'Years Experience'    },
-  { value: '8+',    label: 'Projects Delivered'  },
+  { value: '5+',    label: 'Projects Delivered'  },
   { value: '60%',   label: 'Latency Reduction' },
-  { value: '1.5k+', label: 'Distributed Proxies' },
 ] as const

@@ -1,21 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#0F0F0F"/>
-  <rect x="1" y="1" width="30" height="30" rx="7" stroke="#195EFF" stroke-width="1" stroke-opacity="0.5"/>
-  <rect x="1" y="1" width="30" height="30" rx="7" stroke="url(#lime-accent)" stroke-width="1" stroke-opacity="0.3"/>
   <defs>
-    <linearGradient id="lime-accent" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+    <linearGradient id="fav-gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
       <stop stop-color="#195EFF"/>
       <stop offset="1" stop-color="#D8FD49"/>
     </linearGradient>
   </defs>
-  <text
-    x="16"
-    y="22"
-    font-family="'Geist', 'Inter', system-ui, sans-serif"
-    font-weight="700"
-    font-size="13"
-    fill="url(#lime-accent)"
-    text-anchor="middle"
-    letter-spacing="-0.5"
-  >SD</text>
+  <rect width="32" height="32" rx="8" fill="url(#fav-gradient)"/>
+  
+  <path
+    d="M10 10 L16 16 L10 22 M17 22 L24 22"
+    stroke="#FFFFFF"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
 </svg>

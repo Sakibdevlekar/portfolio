@@ -123,7 +123,7 @@ export function About() {
                 My core expertise spans building modular REST APIs with Node.js and Express.js, designing MongoDB/MySQL schemas, and optimizing aggregation pipelines. At Bluebash, I architected a reseller platform and optimized database performance, cutting API response times by <strong>~60%</strong>.
               </p>
               <p>
-                I also engineer automated monitoring for <strong>1,500+ distributed proxy resources</strong> across 15+ global locations and enforce strict JWT/RBAC security policies.
+                I've contributed to infrastructure monitoring systems at scale, including client platforms managing <strong>1,500+ distributed proxy resources</strong>, and enforce strict JWT/RBAC security policies.
               </p>
             </div>
           </FadeIn>
@@ -224,10 +224,10 @@ export function About() {
               <div>
                 <p className="text-xs font-mono text-base-400 uppercase tracking-wider">Current Focus</p>
                 <p className="text-sm font-semibold text-base-800">
-                  {experience[0]?.role} <span className="text-base-400 font-normal">at</span> {experience[0]?.company}
+                  {experience[0]?.role} <span className="font-normal">at</span> {experience[0]?.company}
                 </p>
                 <p className="text-xs text-base-500 mt-0.5">
-                  Building SaaS reseller architecture & proxy telemetry
+                  Building SaaS reseller architecture & proxy System
                 </p>
               </div>
             </div>
