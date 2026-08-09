@@ -124,7 +124,7 @@ export function ArchitectureCarousel() {
           rotateX,
           rotateY,
         }}
-        className="relative w-full max-w-lg h-[400px] rounded-3xl bg-white/60 dark:bg-base-900/60 backdrop-blur-2xl border border-base-200/50 shadow-[0_8px_40px_rgb(25,94,255,0.12)] flex items-center justify-center cursor-crosshair group overflow-hidden mb-8 transition-shadow duration-500 hover:shadow-[0_8px_50px_rgb(25,94,255,0.2)]"
+        className="relative w-full max-w-lg h-[320px] sm:h-[360px] md:h-[400px] rounded-3xl bg-white/60 dark:bg-base-900/60 backdrop-blur-2xl border border-base-200/50 shadow-[0_8px_40px_rgb(25,94,255,0.12)] flex items-center justify-center cursor-crosshair group overflow-hidden mb-8 transition-[box-shadow,height] duration-500 hover:shadow-[0_8px_50px_rgb(25,94,255,0.2)]"
       >
         {/* Premium animated top gradient border */}
         <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-signal-500 via-purple-500 to-brand-lime opacity-40 group-hover:opacity-100 transition-opacity duration-500" />
@@ -166,14 +166,16 @@ export function ArchitectureCarousel() {
         <AnimatePresence mode="wait">
           <motion.div
             key={currentArch.id}
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 1.05 }}
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.5, ease: "easeInOut" }}
-            className="absolute inset-0"
+            className="absolute inset-0 flex items-center justify-center pointer-events-none"
           >
-            {/* SVG Data Lines */}
-            <svg className="absolute inset-0 w-full h-full pointer-events-none">
+            {/* Responsive Scaling Wrapper */}
+            <div className="relative w-[500px] h-[400px] scale-[0.6] sm:scale-[0.8] md:scale-100 transform origin-center flex-shrink-0 pointer-events-auto">
+              {/* SVG Data Lines */}
+              <svg className="absolute inset-0 w-full h-full pointer-events-none">
               {/* Static Dashed Paths */}
               {currentArch.connections.map((conn, i) => (
                 <path key={`static-${i}`} d={conn.path} stroke="var(--color-border-strong)" strokeWidth="1" strokeDasharray="4 4" fill="none" className="opacity-40" />
@@ -237,12 +239,13 @@ export function ArchitectureCarousel() {
                 </motion.div>
               )
             })}
+            </div>
           </motion.div>
         </AnimatePresence>
 
-        {/* Floating Status HUD (Full Capability) */}
+        {/* Floating Status HUD */}
         <motion.div
-          className="absolute bottom-6 left-6 px-4 py-2 rounded-xl bg-[var(--color-surface)]/90 backdrop-blur-md border border-[var(--color-border-strong)] flex flex-col gap-1 z-10"
+          className="absolute bottom-4 left-4 md:bottom-6 md:left-6 px-3 md:px-4 py-2 rounded-xl bg-[var(--color-surface)]/90 backdrop-blur-md border border-[var(--color-border-strong)] flex flex-col gap-1 z-10"
         >
           <div className="flex items-center gap-2">
             <span className={`w-2 h-2 rounded-full bg-[var(--color-brand-lime)] animate-pulse`} />
@@ -274,7 +277,7 @@ export function ArchitectureCarousel() {
                 initial={{ opacity: 0, y: 5 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -5 }}
-                className="font-display text-lg font-bold text-[var(--color-text-heading)]"
+                className="font-display text-base md:text-lg font-bold text-[var(--color-text-heading)] leading-tight"
               >
                 {currentArch.name}
               </motion.h3>
