@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "homepage": "https://sakibdevlekar.github.io/portfolio/",
+  "author": "Sakib Devlekar",
   "scripts": {
     "dev": "vite --base=/portfolio/",
     "prebuild": "node scripts/generate-seo-assets.mjs",
