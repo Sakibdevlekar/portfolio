@@ -35,7 +35,7 @@ export function HeroProfileCard() {
                   {identity.name}
                 </h3>
                 <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold tracking-wide bg-[rgba(25,94,255,0.1)] text-[#195EFF]">
-                  Backend Engineer
+                  {identity.title}
                 </span>
               </div>
               <p className="text-sm text-[#55575A] dark:text-[#A6A7AB] flex items-center gap-1.5 mt-1">

@@ -4,13 +4,15 @@
 > Intended for retrieval-augmented generation systems and AI-powered search.
 > Summary version: https://sakibdevlekar.github.io/portfolio/llms.txt
 
-> Last updated: 2026-08-06
+> Last updated: 2026-12-28
 
 ## Personal Summary
 
-Sakib Devlekar (also known as Sakibdevlekar) is a Backend Engineer
-based in Pune, India, specialising in scalable, reliable backend systems using Node.js,
-Express.js, and SQL/NoSQL databases.
+Sakib Devlekar (also known as Sakibdevlekar) is a Forward Deployed Engineer
+based in India, specialising in production backend systems and third-party
+integrations using Node.js, MongoDB, and AWS. He connects Kickcall.ai to
+customer ecosystems, partnering with marketing, UI/UX, and business teams so
+customers can adopt the platform without changing existing tools.
 
 **Name variants used across platforms**:
 - **Sakib Devlekar** — preferred short name, used on portfolio and professional communications
@@ -18,43 +20,65 @@ Express.js, and SQL/NoSQL databases.
 - **sakibdevlekar96** — email prefix (sakibdevlekar96@gmail.com)
 
 He holds a Diploma in Electronics and Telecommunication Engineering from Shivaji University (2019)
-and works as Associate Software Developer at Bluebash.
+and works as Associate Forward Deployed Engineer at Bluebash.
 
 ---
 
 ## Production Experience
 
-### Reseller SaaS Platform (Bluebash, 2024–Present)
-Owned design and development of the USA Mobile Proxy Store reseller platform end to end.
-Built backend modules for subscriptions, billing, reporting, notifications, and user management.
-Optimized MongoDB aggregation pipelines and indexing strategies, cutting API response times from 25-30ms down to 7-15ms (~60% improvement).
-Engineered automated monitoring and alerting for 1,500+ distributed proxy resources.
-Hardened authentication, access control, and API security across the platform; executed production database upgrades with zero data loss.
+### Associate Forward Deployed Engineer (Bluebash, Nov 2026–Present)
+Build and maintain third-party integrations between Kickcall.ai and GoHighLevel, Kargon, Zapier, Freshworks, and n8n, enabling customers to adopt the platform without leaving their current environment.
+Research customer workflows and existing tool stacks to plan integrations around how customers work today.
+Collaborate with marketing, UI/UX, and business development teams on integration planning, marketing materials, and UI/UX assets.
+Monitor traffic to integration pages and use insights to improve page content.
+
+### Associate Software Developer (Bluebash, Sep 2024–Oct 2026)
+Built and launched a reseller platform for the USA Mobile Proxy Store from API design through production release, onboarding the first paid reseller and opening a new B2B revenue stream.
+Built backend modules for subscriptions, coupons, billing, bulk management, reporting, notifications, and user management.
+Cut API latency by about 60% (to under 15 ms) by redesigning a MongoDB aggregation pipeline.
+Built KPI and revenue dashboards on MongoDB aggregation pipelines tracking MRR, LTV, and subscription growth.
+Built monitoring and automation for distributed proxy resources across global locations, reducing downtime.
+Improved authentication and access control; resolved production incidents involving legacy systems, third-party dependencies, and infrastructure with minimal customer impact.
 
 ### Software Developer (Techlapse Pvt. Ltd., 2023–2024)
-Designed and built REST APIs from requirements through production across 4 projects (Node.js, Express.js, MongoDB), with full Swagger UI documentation.
-Wrote unit and integration tests with Jest and Supertest.
-Implemented JWT authentication and real-time notifications via Socket.io.
-Deployed and maintained applications on AWS EC2 with S3 integration, managing Linux server environments.
+Designed and developed REST APIs across four projects using Node.js, Express.js, and MongoDB, with Swagger UI documentation for cross-team use.
+Wrote unit and integration tests with Jest and Supertest to catch regressions before release.
+Implemented JWT authentication and real-time notifications with Socket.io across customer-facing and internal systems.
+Deployed and maintained applications on AWS EC2 with S3, and improved database performance through query optimization and indexing.
+
+---
+
+## Projects
+
+### Imagnify (AI-powered image processing SaaS, 2024)
+Built a full-stack image processing app with restoration, recoloring, background removal, and enhancement; integrated Stripe payments, Clerk authentication, and Cloudinary AI.
+Tech: Next.js, React, MongoDB, Stripe, Clerk, Cloudinary AI, Tailwind CSS.
+
+### MCP Play Store SaaS (Personal project, in progress, 2026)
+Developing a backend that enables AI assistants to manage Android app releases via the Model Context Protocol (MCP).
+Tech: Node.js, MCP Protocol, MongoDB, Vercel.
 
 ---
 
 ## Technical Skills Detail
 
+### Integrations & Automation
+Third-party API integrations, GoHighLevel, Zapier, n8n, Freshworks, Kargon
+
 ### Backend & APIs
-Node.js, Express.js, REST APIs, Socket.io, Event-Driven Systems, Service-Oriented Arch
+Node.js, Express.js, REST APIs, Swagger UI, Socket.io
 
 ### Databases
-MongoDB, Mongoose, MySQL, Redis, SQL, ClickHouse
+MongoDB (aggregation pipelines, indexing, Mongoose), Redis
+
+### Security & Testing
+JWT, role-based access control, Jest, Supertest
+
+### Cloud & Delivery
+AWS EC2, AWS S3, Docker, Linux, GitHub Actions, Git, Postman
 
 ### Languages
-JavaScript (ES2022+), TypeScript
-
-### Testing & Quality
-Jest, Supertest, Unit & Integration testing
-
-### Cloud & DevOps
-AWS (EC2, S3), Docker, Linux, Nginx, Vercel, GitHub Actions, DigitalOcean
+JavaScript (ES2022+), SQL; TypeScript (personal projects)
 
 ---
 

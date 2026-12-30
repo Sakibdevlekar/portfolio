@@ -20,7 +20,7 @@ import { SECTION_IDS }     from '../../lib/constants'
 import { cn }              from '../../lib/utils'
 
 export function Projects() {
-  const personalProjects = projects.filter((p) => p.id === 'imagnify' || p.id === 'mcp-integration-gateway')
+  const personalProjects = projects.filter((p) => p.id === 'imagnify' || p.id === 'mcp-play-store-saas')
 
   return (
     <SectionWrapper

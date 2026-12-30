@@ -166,8 +166,8 @@ export function Contact() {
           Let's build something <span className="text-gradient">extraordinary</span>
         </h2>
         <p className="mt-4 text-base-500 text-lg">
-          Open to AI engineering roles, consulting, and interesting open-source
-          collaboration. I usually respond within 24 hours.
+          Open to Forward Deployed Engineering, backend, and integrations roles,
+          plus interesting open-source collaboration. I usually respond within 24 hours.
         </p>
       </FadeIn>
 

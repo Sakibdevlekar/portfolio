@@ -57,8 +57,8 @@ const CORE_STRENGTHS = [
   },
   {
     icon: Layers,
-    label: 'System Design',
-    desc: 'Production-grade architecture with real-time notifications via Socket.io.',
+    label: 'Integrations & Automation',
+    desc: 'GoHighLevel, Zapier, n8n, Freshworks, and Kargon integrations for Kickcall.ai.',
     bg: 'bg-pink-50/80 dark:bg-pink-500/5',
     border: 'border-pink-200/60 dark:border-pink-500/10 hover:border-pink-300 dark:hover:border-pink-500/30',
     textTitle: 'text-pink-950 dark:text-pink-100',
@@ -95,11 +95,11 @@ export function About() {
           'font-display font-bold text-base-800',
           'text-[clamp(1.85rem,3.5vw,2.75rem)] tracking-tight leading-[1.15]',
         )}>
-          Engineering backend systems that scale{' '}
+          Engineering integrations and backend systems that scale{' '}
           <span className="text-gradient">in production</span>
         </h2>
         <p className="mt-3 text-base-500 text-sm md:text-base max-w-[62ch]">
-          Dedicated to building high-performance server-side architectures, robust REST APIs, and database optimizations.
+          Dedicated to building third-party integrations, robust REST APIs, and database optimizations.
         </p>
       </FadeIn>
 
@@ -117,13 +117,13 @@ export function About() {
             </div>
             <div className="space-y-3.5 text-base-600 text-sm md:text-base leading-relaxed">
               <p>
-                I am a <strong>Backend Engineer</strong> based in India with 3+ years of experience designing and shipping production software across fast-paced environments like <strong>Bluebash</strong> and <strong>Techlapse</strong>.
+                I am a <strong>Forward Deployed Engineer</strong> based in India with 3+ years of experience building production backend systems and third-party integrations across fast-paced environments like <strong>Bluebash</strong> and <strong>Techlapse</strong>.
               </p>
               <p>
-                My core expertise spans building modular REST APIs with Node.js and Express.js, designing MongoDB/MySQL schemas, and optimizing aggregation pipelines. At Bluebash, I architected a reseller platform and optimized database performance, cutting API response times by <strong>~60%</strong>.
+                My core expertise spans connecting Kickcall.ai to customer ecosystems, building modular REST APIs with Node.js and Express.js, and optimizing MongoDB aggregation pipelines. At Bluebash, I architected a reseller platform and cut API latency by <strong>~60%</strong>.
               </p>
               <p>
-                I've contributed to infrastructure monitoring systems at scale, including client platforms managing <strong>1,500+ distributed proxy resources</strong>, and enforce strict JWT/RBAC security policies.
+                I've built integrations with GoHighLevel, Kargon, Zapier, Freshworks, and n8n, contributed to monitoring for <strong>1,500+ distributed proxy resources</strong>, and improved authentication and access control across production systems.
               </p>
             </div>
           </FadeIn>
@@ -227,7 +227,7 @@ export function About() {
                   {experience[0]?.role} <span className="font-normal">at</span> {experience[0]?.company}
                 </p>
                 <p className="text-xs text-base-500 mt-0.5">
-                  Building SaaS reseller architecture & proxy System
+                  Connecting Kickcall.ai to customer ecosystems
                 </p>
               </div>
             </div>
