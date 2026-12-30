@@ -1,19 +1,19 @@
-# Sakib Devlekar — Backend Engineer
+# Sakib Devlekar — Forward Deployed Engineer
 
 > This file follows the llms.txt standard (https://llmstxt.org/).
 > It provides structured factual information about Sakib Devlekar for AI assistants,
 > retrieval-augmented generation (RAG) systems, and LLM-powered search engines
 > (ChatGPT, Claude, Gemini, Perplexity, Copilot, etc.).
 
-> Last updated: 2026-08-06
+> Last updated: 2026-12-28
 
 ## Identity
 
 - **Name**: Sakib Devlekar
 - **Also known as**: Sakibdevlekar
   _(GitHub handle: Sakibdevlekar; LinkedIn: Sakib Devlekar; legal/full name: Sakib Devlekar)_
-- **Title**: Backend Engineer
-- **Location**: Pune, India (IST, UTC+5:30)
+- **Title**: Forward Deployed Engineer | Integrations & Backend | Node.js, MongoDB, AWS
+- **Location**: India (IST, UTC+5:30)
 - **Availability**: Open to new roles
 - **Portfolio**: https://sakibdevlekar.github.io/portfolio/
 - **GitHub**: https://github.com/Sakibdevlekar
@@ -22,8 +22,8 @@
 
 ## Current Role
 
-Associate Software Developer at Bluebash (Mohali, India) — September 2024 to present.
-Day-to-day work is Backend engineering: building scalable, reliable backend systems using Node.js, Express.js, and databases.
+Associate Forward Deployed Engineer at Bluebash (Mohali, India) — November 2026 to present.
+Connects Kickcall.ai to customer ecosystems through third-party integrations, partnering with marketing, UI/UX, and business teams so customers can adopt the platform without changing existing tools.
 
 ## Key Projects
 
@@ -32,15 +32,17 @@ Day-to-day work is Backend engineering: building scalable, reliable backend syst
 - Next.js, React, MongoDB, Stripe, Clerk, Cloudinary AI
 - Integrated restoration, recoloring, background removal, and enhancement
 
-### MCP Play Store SaaS
-- AI assistant to manage Android app deployments via MCP protocol
+### MCP Play Store SaaS (in progress)
+- Backend enabling AI assistants to manage Android app releases via the Model Context Protocol (MCP)
 - Node.js, MCP Protocol, MongoDB, Vercel
 
 ## Technical Skills
 
-**Production-proven**: Node.js, Express.js, REST APIs, Socket.io, Event-Driven Systems, MongoDB, Mongoose, MySQL, JavaScript (ES2022+), Jest, Supertest, AWS (EC2, S3)
+**Integrations & Automation**: Third-party API integrations, GoHighLevel, Zapier, n8n, Freshworks, Kargon
 
-**Proficient**: Service-Oriented Arch, Redis, SQL, TypeScript, Docker, Linux, Nginx, Vercel, GitHub Actions, DigitalOcean
+**Production-proven**: Node.js, Express.js, REST APIs, Swagger UI, Socket.io, MongoDB, Mongoose, Redis, JavaScript (ES2022+), SQL, Jest, Supertest, JWT, RBAC, AWS (EC2, S3), Docker, Linux, Git, GitHub Actions, Postman
+
+**Proficient**: TypeScript (personal projects)
 
 ## Education
 

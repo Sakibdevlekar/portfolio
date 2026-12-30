@@ -83,7 +83,7 @@ export function Hero() {
                 'max-w-[50ch]',
               )}
             >
-              Backend Engineer with 3+ years of experience designing and building scalable backend systems, high-throughput APIs, and database optimizations. Currently building at{' '}
+              Forward Deployed Engineer with 3+ years of experience building production backend systems and third-party integrations. Currently building at{' '}
               <a
                 href="https://bluebash.co"
                 target="_blank"
@@ -113,7 +113,7 @@ export function Hero() {
 
               <Magnetic>
                 <motion.a
-                  href="/Sakib_Devlekar_Backend_Engineer.pdf"
+                  href={`${import.meta.env.BASE_URL}Sakib_Devlekar_Backend_Engineer.pdf`}
                   download="Sakib_Devlekar_Backend_Engineer.pdf"
                   className="btn-ghost"
                   {...buttonTap}

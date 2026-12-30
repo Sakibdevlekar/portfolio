@@ -18,11 +18,11 @@ export const NAV_ITEMS = [
 
 /** Typewriter strings for Hero headline */
 export const HERO_ROLES = [
-  'Backend Engineer',
+  'Forward Deployed Engineer',
+  'Integrations & Backend',
   'Node.js Developer',
   'API Architect',
   'Database Optimization',
-  'System Design',
 ] as const
 
 /** Stat cards shown in About section */
